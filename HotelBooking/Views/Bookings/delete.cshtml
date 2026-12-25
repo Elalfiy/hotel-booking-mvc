@@ -1,14 +1,14 @@
 ﻿@model HotelMs.Models.Booking
 
 @{
-    ViewData["Title"] = "delete";
+    ViewData["Title"] = "Delete Booking";
 }
 
-<h1>delete</h1>
+<h1>Delete Booking</h1>
 
 <h3>Are you sure you want to delete this?</h3>
 <div>
-    <h4>Booking</h4>
+    
     <hr />
     <dl class="row">
         <dt class = "col-sm-2">
@@ -40,6 +40,6 @@
     <form asp-action="delete">
         <input type="hidden" asp-for="BookingId" />
         <input type="submit" value="Delete" class="btn btn-danger" /> |
-        <a asp-action="Index">Back to List</a>
+        <a asp-action="Index">&larr; Back to list</a>
     </form>
 </div>
